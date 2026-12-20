@@ -1,15 +1,3 @@
-"""
-EV Charging Demand Prediction - Streamlit App
-Model: LSTM + Attention
-Target: energy_demand_kwh
-
-Run:
-    pip install -r requirements.txt
-    streamlit run app.py
-
-Upload ev_charging_demand_prediction_dataset.csv in the app.
-"""
-
 import io
 import os
 import tempfile
